@@ -1,0 +1,19 @@
+# Compiled binaries (the "heavy" stuff)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# Test binaries and coverage reports
+*.test
+*.out
+*.coverprofile
+
+# Environment files (sensitive info/secrets)
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
